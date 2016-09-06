@@ -9,15 +9,15 @@ You can view all the available commands using `%help`.<br>
 For any command, you can also use `%<command> help`, replacing `<command>` with the name of the command. For example, try typing `%server help`. This works for _every_ command and sub-command, so (for example) if you are having trouble with ignoring a channel, try `%ignore add channel help`.
 
 ### Authorize the bot for your server
-After you've looked through the help, find the command to authorize the bot, and then type that in your server's chat. You should be given some IDs; you'll need them to generate your 5-digit authorization code. Find each digit as follows:
+After you've looked through the help, find the command to authorize the bot, and then type that in your server's chat. You should be given some IDs; you'll need them to generate your 5(or 6)-digit authorization code. Find each digit as follows:
 
 1. The first digit of the auth code is the last digit of your server's ID
 2. The second digit is the last digit of your user ID
-3. The third digit is the number of voice channels on the server (Note: could be more than 1 digit!)
-4. The fourth digit is the last digit of your "discriminator" (the 4 digit number after your username). 
+3. The third (and possibly fourth) digit(s) is the number of voice channels on the server (Note: could be more than 1 digit!)
+4. The next digit is the last digit of your "discriminator" (the 4 digit number after your username). 
 5. The final digit is the number of `e`'s in the phrase: `Please read everything in %help`
 
-Simply combine those 5 digits in order to form your authorization code.
+Simply combine those 5 (or 6) digits in order to form your authorization code.
 
 ### Set up common features
 After you have authorized Spectra, you can now begin to customize the bot for your server. Here are some things you might want to do:
