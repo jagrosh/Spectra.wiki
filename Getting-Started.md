@@ -15,7 +15,7 @@ After you've looked through the help, find the command to authorize the bot, and
 2. The second digit is the last digit of your user ID
 3. The third (and possibly fourth) digit(s) is the number of voice channels on the server (Note: could be more than 1 digit!)
 4. The next digit is the last digit of your "discriminator" (the 4 digit number after your username). 
-5. The final digit is the number of `e`'s in the phrase: `Read %help and %<subcommand> help please`
+5. The final digit is the number of `e`'s in the phrase: `Please read %help and %<subcommand> help`
 
 Simply combine those 5 (or 6) digits in order to form your authorization code.
 
