@@ -1,5 +1,5 @@
 ### Add the bot to your server
-You can add the bot by clicking this link:<br>
+You can add the bot by clicking this link (if it's not already there):<br>
 🔗 https://discordapp.com/oauth2/authorize?client_id=169456930362884098&permissions=297921599&scope=bot<br>
 You can remove permissions if you wish, but some commands require some extra permissions; what is listed is the "recommended" set.<br>
 
