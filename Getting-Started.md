@@ -16,7 +16,7 @@ After you've looked through the help, find the command to authorize the bot, and
 4. The next digit is the _last_ digit of your "discriminator" (the 4 digit number after your username; but only use the last digit!). 
 5. The final digit is the number of `e`'s in the phrase: "`Please read %help and %<subcommand> help`"
 
-Simply combine those 5 (or 6) digits in order to form your authorization code.<br>⚠ **NOTE**: The bot will not respond to other commands until the server is authorized.
+Simply combine those 5 (or 6) digits in order to form your authorization code.<br>⚠ **NOTE**: The bot __will not respond to other commands__ until the server is authorized.
 
 ### Set up common features
 After you have authorized Spectra, you can now begin to customize the bot for your server. Here are some things you might want to do:
