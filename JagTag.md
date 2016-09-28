@@ -1,4 +1,5 @@
 ## JagTag Notation
+(Also check out the [[JagTag#examples]] at the bottom!)
 ### Simple Replacements
 |JagTag Syntax|Description|Example Usage|Example Output|
 |---|---|---|---|
@@ -42,6 +43,7 @@
 |{note:TEXT}|Gets removed at interpretation (like a comment).|This is {note:not actually} cool|This is cool|
 
 ## Examples:
-* Mention a user: `<@{userid}>`
-* Give a response only if one is provided: `{if:{argslen}|=|0|then:Please say something|else:{nick} said: {args}}`
-* Give the number of users in a server _only_ if it is a multiple of 100: `{if:{math:{servercount}}|%|100}|=|0|then:That's {servercount} users!|else:}`
+* **Mention a user**: `<@{userid}>`
+* **Give a response only if one is provided**: `{if:{argslen}|=|0|then:Please say something|else:{nick} said: {args}}`
+* **Give the number of users in a server _only_ if it is a multiple of 100**: `{if:{math:{servercount}}|%|100}|=|0|then:That's {servercount} users!|else:}`
+* **Pick a random phrase**: `I ate {choose:too many|a lot of|a big pile of|{range:0|100}|2 and a half} cookies!`
