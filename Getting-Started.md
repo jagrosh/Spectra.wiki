@@ -1,7 +1,5 @@
 ### Add the bot to your server
-You can add the bot by clicking this link (if it's not already there):<br>
-🔗 https://discordapp.com/oauth2/authorize?client_id=169456930362884098&permissions=297921599&scope=bot<br>
-You can remove permissions if you wish, but some commands require some extra permissions; what is listed is the "recommended" set.<br>
+Please read everything on this page, and then you can add the bot to your server via the link at the bottom.
 
 ### See a list of all commands
 You can view all the available commands using `%help`.<br>
@@ -25,3 +23,8 @@ After you have authorized Spectra, you can now begin to customize the bot for yo
 * **Create Custom Commands** - See [[Creating a Custom Command]] for how to make a "custom command" with Spectra
 * **Set up tag mirrors** - Do you use Spectra on other servers, and want to use tags from there? See [[All About Tags!]] or `%tag mirror help` for setting up a mirror to that server so you can use those tags here!
 * **Add moderators** - Give your moderators access to the Moderator-level commands by adding their role -> `%mod add role <rolename>` (See `%mod help` for more info)
+
+### Link
+You can add the bot by clicking this link (if it's not already there):<br>
+🔗 https://discordapp.com/oauth2/authorize?client_id=169456930362884098&permissions=297921599&scope=bot<br>
+You can remove permissions if you wish, but some commands require some extra permissions; what is listed is the "recommended" set.<br>
