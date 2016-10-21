@@ -1,5 +1,5 @@
 # User Commands
-**about**<br>
+<a name="about">**about**</a><br>
 Usage: `%about`<br>
 Aliases: botabout hello<br>
 *This command displays basic information about the current state of the bot, as well as how to get in touch with the author.*
@@ -75,7 +75,7 @@ Aliases: emotes emoji charinfo<br>
 > Usage: `%emote list`<br>
 > *This command shows the emotes that are currently available on the server*
 
-**google**<br>
+<a name="google">**google**</a><br>
 Usage: `%google <query>`<br>
 Aliases: g websearch<br>
 *This command finds the top result on Google for the given query.*
