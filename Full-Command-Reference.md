@@ -1,10 +1,12 @@
+Spectra Commands (v3.2.2)
+
 # User Commands
 <a name="about">**about**</a><br>
 Usage: `%about`<br>
 Aliases: botabout hello<br>
 *This command displays basic information about the current state of the bot, as well as how to get in touch with the author.*
 
-**achievements**<br>
+<a name="achievements">**achievements**</a><br>
 Usage: `%achievements [username]`<br>
 Aliases: achieve awards<br>
 *This command shows the specified user's (or your, with no input) achievements. These are small badges to show off your use and mastery of Spectra*
@@ -13,24 +15,24 @@ Aliases: achieve awards<br>
 > Usage: `%achievements list`<br>
 > *This command shows the full achievements list, with short descriptions of how to get each one.*
 
-**afk**<br>
+<a name="afk">**afk**</a><br>
 Usage: `%afk [message]`<br>
 *This command marks you as Away From Keyboard. While away, whenever you are directly mentioned (and Spectra can see the mention), it will relay the info to you via a Direct Message. If you include a message when using the command, Spectra will also autoreply to the mention with your message. The next time you start typing or send a message, your AFK status will be automatically revoked.*
 
-**archive**<br>
+<a name="archive">**archive**</a><br>
 Usage: `%archive <numposts> [channel]`<br>
 *This command is used to save all of the currently-visible text from the current chat, format it, and upload it for easy viewing and/or saving. This command requires a number of posts to archive (up to 1000), and optionally a channel to archive in. If you do not include a channel name, the archive will be of the current channel. You may only create archives where you can see the channel contents.*
 
-**avatar**<br>
+<a name="avatar">**avatar**</a><br>
 Usage: `%avatar [username]`<br>
 Aliases: avy avi<br>
 *This command displays the given user's avatar (image), or your own if no user is provided. If possible, it will upload the image; otherwise it will provide a link.*
 
-**channel**<br>
+<a name="channel">**channel**</a><br>
 Usage: `%channel [channel]`<br>
 *This command displays information about the given channel, or the current channel if none is provided. This can be used to show information about "hidden" channels as well. This is public information (Spectra doesn't need any permissions to view it), so please keep important or sensitive information out of channel topics. Use pins instead.*
 
-**colorme**<br>
+<a name="colorme">**colorme**</a><br>
 Usage: `%colorme <color>`<br>
 *This command sets the color of your role. It can only be used if your color-determinant role (the role that controls your username color) has been added to the colorme list. The colormust be a #hex or integer code.*
 
@@ -38,7 +40,7 @@ Usage: `%colorme <color>`<br>
 > Usage: `%colorme list`<br>
 > *This command lists the roles that can be recolored from the colorme command.*
 
-**contest**<br>
+<a name="contest">**contest**</a><br>
 Usage: `%contest <subcommand>`<br>
 *This command is the hub for the contest commands. Spectra Contests are automated competitions. They are created with set time boundaries and rules, and only accept entries between the given times.*
 
@@ -58,15 +60,15 @@ Usage: `%contest <subcommand>`<br>
 > Usage: `%contest time <contestname>`<br>
 > *This command shows the time for a contest. For contests that have ended, it will show how long ago they ended. For current contests, it will show how much time remains. For upcoming contests, it will show how long until it starts.*
 
-**donate**<br>
+<a name="donate">**donate**</a><br>
 Usage: `%donate`<br>
 *This command provides information on how to donate to the author of Spectra, jagrosh. It includes links for how to help him out, even if you don't want to donate money! Also, it shows the top donators.*
 
-**draw**<br>
+<a name="draw">**draw**</a><br>
 Usage: `%draw [hexcolor]`<br>
 *This command draws an electric wave using the same algorithm that Spectra uses to generate avatars. If no color is provided, it will generate it in a random color. To provide a color use hex (like #8FC73E) or an integer value (like 9422654).*
 
-**emote**<br>
+<a name="emote">**emote**</a><br>
 Usage: `%emote <emote>`<br>
 Aliases: emotes emoji charinfo<br>
 *This command shows detailed information about an emote, emoji, or character.*
@@ -80,43 +82,43 @@ Usage: `%google <query>`<br>
 Aliases: g websearch<br>
 *This command finds the top result on Google for the given query.*
 
-**image**<br>
+<a name="image">**image**</a><br>
 Usage: `%image <query>`<br>
 Aliases: img pic<br>
 *This command searches Bing for an image matching the given query.*
 
-**imgur**<br>
+<a name="imgur">**imgur**</a><br>
 Usage: `%imgur <url|attachment>`<br>
 *This command uploads the given image URL or attachment to imgur, and returns the link of the new image.*
 
-**info**<br>
+<a name="info">**info**</a><br>
 Usage: `%info [username]`<br>
 Aliases: i userinfo<br>
 *This command provides basic information about the given user, or the caller of the command if no user is provided. If used within a guild, and the given user is in the guild, additional information about the user in the guild will also be provided.*
 
-**invite**<br>
+<a name="invite">**invite**</a><br>
 Usage: `%invite`<br>
 *This command provides a link for inviting Spectra to a server, as well providing an invite to jagrosh's bot server.*
 
-**makebot**<br>
+<a name="makebot">**makebot**</a><br>
 Usage: `%makebot`<br>
 *This command writes a new bot in python for the discord.py library. The commands for the bot are selected from Spectra's tag database.*
 
-**names**<br>
+<a name="names">**names**</a><br>
 Usage: `%names [username]`<br>
 Aliases: pastnames namehistory<br>
 *This command displays a user's (or your, if no user is provided) previous usernames. These are only tracked during the time Spectra can see the user, and nicknames are not tracked.*
 
-**nick**<br>
+<a name="nick">**nick**</a><br>
 Usage: `%nick [nickname]`<br>
 *this command is used to set a user's nickname if the user has the Change Nickname permission and Spectra has the Manage Nicknames permissions (for mobile users)*
 
-**ping**<br>
+<a name="ping">**ping**</a><br>
 Usage: `%ping`<br>
 Aliases: pang peng pong pung<br>
 *This command checks the difference in time between when discord recieves the command and when discord receives Spectra's response. The response is then edited to reflect the difference.*
 
-**profile**<br>
+<a name="profile">**profile**</a><br>
 Usage: `%profile [username]`<br>
 Aliases: p<br>
 *This command is used to keep track of user profiles, with information for various games and services. Profiles are maintains across all servers.*
@@ -209,7 +211,7 @@ Aliases: p<br>
 > Usage: `%profile youtube <info>`<br>
 > *This command sets the YouTube channel field in the profile.*
 
-**reminder**<br>
+<a name="reminder">**reminder**</a><br>
 Usage: `%reminder <time> <message>`<br>
 Aliases: remind remindme<br>
 *This command is used to set reminders. The reminder will be sent to the channel it was set in (or in DMs if you set it in DMs or the channel is no longer available).*
@@ -223,7 +225,7 @@ Aliases: remind remindme<br>
 Aliases: delete cancel clear<br>
 > *This command cancels a reminder. The index must be the number of the given reminder when using `%remind list`*
 
-**roleme**<br>
+<a name="roleme">**roleme**</a><br>
 Usage: `%roleme <rolename>`<br>
 *This command gives you a role if an admin has set it to be a self-assignable role. By default, no roles are self-assignable.*
 
@@ -231,11 +233,11 @@ Usage: `%roleme <rolename>`<br>
 > Usage: `%roleme list`<br>
 > *This command lists the roles that can be self-assigned from the roleme command.*
 
-**roll**<br>
+<a name="roll">**roll**</a><br>
 Usage: `%roll <[numRolls]#[numDice][<d|D>numSides][<+|->modifier]>`<br>
 *This command is used for rolling one or more sets of dice. Each set must must include a number of dice, and number of sides, or a modifier (or any combination). The format to roll 3 d20 dice with a positive modifier of 4 would be `3d20+4`. Multiple sets like this can be used, and should be separated by commas. Additionally, any missing numbers will be replaced by the defaults (1d6+0). So, `d30` will roll 1d30+0.*
 
-**room**<br>
+<a name="room">**room**</a><br>
 Usage: `%room [command]`<br>
 *This command is used for users on the server to make and manage their own private text channels or temporary voice channels. These channels are hidden from all users (except those with the Administrator permission).*
 
@@ -245,8 +247,7 @@ Usage: `%room [command]`<br>
 
 > **room join**<br>
 > Usage: `%room join <roomname>`<br>
-> *There is no help information available for this command.
-Please contact jagrosh if you see this*
+> *This command is used to join a private room on the server.*
 
 > **room kick**<br>
 > Usage: `%room kick <username>`<br>
@@ -290,12 +291,12 @@ Aliases: delete<br>
 > Usage: `%room voice <room name>`<br>
 > *This command creates a temporary voice channel. It will be automatically deleted when there are no users left in it.*
 
-**find**<br>
+<a name="find">**find**</a><br>
 Usage: `%find <query>`<br>
 Aliases: ctrlf<br>
 *This command searches through past messages for messages containing the provided text. The search is not case-sensitive*
 
-**server**<br>
+<a name="server">**server**</a><br>
 Usage: `%server`<br>
 Aliases: serverinfo srvr guildinfo<br>
 *This command provides basic information about the current server*
@@ -314,16 +315,16 @@ Aliases: games<br>
 > Usage: `%server settings`<br>
 > *This command shows the settings for the current server, including welcome/leave messages, prefixes, and tag commands.*
 
-**speakerphone**<br>
+<a name="speakerphone">**speakerphone**</a><br>
 Usage: `%speakerphone`<br>
 *This command (upon connection) joins the current text channel to another text channel where the command is used. This could be anywhere, so you never know who you might talk to! To hang up, use the command again.*
 
-**stats**<br>
+<a name="stats">**stats**</a><br>
 Usage: `%stats`<br>
 Aliases: statistics<br>
 *This command shows various statistics, including uptime, command usage, and global activity.*
 
-**tag**<br>
+<a name="tag">**tag**</a><br>
 Usage: `%tag <tagname> [tag arguments]`<br>
 Aliases: t<br>
 *This command is used to create, edit, and view "tags". Tags are a method of storing text for easy recollection later. Additionally, some scripting-esque elements can be used to provide extra functionality. See <https://github.com/jagrosh/Spectra/wiki/JagTag> for available elements.*
@@ -376,7 +377,7 @@ Aliases: code<br>
 > Usage: `%tag search [query]`<br>
 > *This command searches for tag names that contain the given query. If no query is provided, the full tag list will be returned.*
 
-**timefor**<br>
+<a name="timefor">**timefor**</a><br>
 Usage: `%timefor [username]`<br>
 Aliases: tf time<br>
 *This command uses the current time in conjunction with the 'timezone' field in a user's profile to determine what time it is for them.*
@@ -384,23 +385,21 @@ Aliases: tf time<br>
 > **timefor timezones**<br>
 > Usage: `%timefor timezones`<br>
 Aliases: list<br>
-> *There is no help information available for this command.
-Please contact jagrosh if you see this*
+> *This command provides a list of all available timezones. Note that these are separated by spaces.*
 
-**welcomeguide**<br>
+<a name="welcomeguide">**welcomeguide**</a><br>
 Usage: `%welcomeguide`<br>
 Aliases: newuserguide welcomeme<br>
 *This command sends the server's current welcome DM to the user who uses the command. This is useful if and admin changes the DM, or if the user misses the DM.*
 
-**youtube**<br>
+<a name="youtube">**youtube**</a><br>
 Usage: `%youtube <query>`<br>
 Aliases: yt<br>
-*There is no help information available for this command.
-Please contact jagrosh if you see this*
+*This command finds the top Youtube result for the given query.*
 
 
 # Moderator Commands
-**tag**<br>
+<a name="tag">**tag**</a><br>
 > **tag override**<br>
 > Usage: `%tag override <tagname> [new contents]`<br>
 > *This command overrides or deletes local tags on the server. This can be used to "disable" unwanted tags, or to use an existing tag for something else.*
@@ -409,7 +408,7 @@ Please contact jagrosh if you see this*
 > > Usage: `%tag override list`<br>
 > > *This command shows which tags have been overridden on the server.*
 
-**ban**<br>
+<a name="ban">**ban**</a><br>
 Usage: `%ban <username> for [reason]`<br>
 *This command bans a user from the server, and deletes any of their messages from within the past 7 days.*
 
@@ -422,11 +421,11 @@ Aliases: hack<br>
 > Usage: `%ban list`<br>
 > *This command references the server's banlist and lsits the users.*
 
-**botscan**<br>
+<a name="botscan">**botscan**</a><br>
 Usage: `%botscan`<br>
 *This command searches for all bots on the current server. It looks for [BOT] accounts, as well as any account with the "Bots" role on the DiscordBots server.*
 
-**clean**<br>
+<a name="clean">**clean**</a><br>
 Usage: `%clean <numposts> [username]`<br>
 Aliases: clear purge<br>
 *This command is used to delete a lot of posts very quickly. Without a given user, it will delete all posts within the number given. If a user is provided, it will look within the given number of posts and only delete posts by that user.*
@@ -455,11 +454,11 @@ Aliases: image img embeds<br>
 Aliases: regex<br>
 > *This command deletes posts (within the last 100) that match the given regex*
 
-**kick**<br>
+<a name="kick">**kick**</a><br>
 Usage: `%kick <username> for [reason]`<br>
 *This command kicks the specified user from the server.*
 
-**mute**<br>
+<a name="mute">**mute**</a><br>
 Usage: `%mute <username> for <time> for [reason]`<br>
 *This command applies the "Muted" role to the specified user for the specified length of time. The muted role can be set up however you wish, although the recommended can be used with `%mute setup`. If a user is muted, leaves the server, and rejoins during the time they should still be muted, the role will be re-applied on entry.*
 
@@ -467,7 +466,7 @@ Usage: `%mute <username> for <time> for [reason]`<br>
 > Usage: `%mute list`<br>
 > *This command shows the list of users that are muted on the server.*
 
-**note**<br>
+<a name="note">**note**</a><br>
 Usage: `%note <username> for [reason]`<br>
 *This command adds a note (tied to a user) to the modlog.*
 
@@ -479,11 +478,11 @@ Usage: `%note <username> for [reason]`<br>
 > Usage: `%note checkid <userId>`<br>
 > *This command searches the modlog for any actions related to the user.*
 
-**softban**<br>
+<a name="softban">**softban**</a><br>
 Usage: `%softban <username> for [reason]`<br>
 *This command first bans a user from the server, clearing any messages within the past 24 hours. Shortly after, the user is unbanned, and a 24 hour mute is applied (they will be muted if they return to the server within 24 hours). This command is essentially clean, kick, and mute wrapped into one easy command.*
 
-**unban**<br>
+<a name="unban">**unban**</a><br>
 Usage: `%unban <username> for [reason]`<br>
 *This command unbans a user from the server, allowing them to rejoin the server.*
 
@@ -492,13 +491,13 @@ Usage: `%unban <username> for [reason]`<br>
 Aliases: hack<br>
 > *This command unbans a user, given their ID*
 
-**unmute**<br>
+<a name="unmute">**unmute**</a><br>
 Usage: `%unmute <username> for [reason]`<br>
 *This command removes the "Muted" role from the specified user. The muted role can be set up however you wish, although the recommended can be used with `%mute setup`.*
 
 
 # Admin Commands
-**colorme**<br>
+<a name="colorme">**colorme**</a><br>
 > **colorme add**<br>
 > Usage: `%colorme add <rolename>`<br>
 > *This command adds a role that can be recolored using the colorme command.*
@@ -507,7 +506,7 @@ Usage: `%unmute <username> for [reason]`<br>
 > Usage: `%colorme remove <rolename>`<br>
 > *This command removes a role that can be recolored from the colorme command.*
 
-**contest**<br>
+<a name="contest">**contest**</a><br>
 > **contest create**<br>
 > Usage: `%contest create <contestname> <time until start> | <length of contest> <rules>`<br>
 Aliases: add<br>
@@ -521,7 +520,7 @@ Aliases: add<br>
 > Usage: `%contest getentries <contestname>`<br>
 > *This contests compiles all the entries for a contest and uploads them (in a .txt file) to the current chat.*
 
-**emote**<br>
+<a name="emote">**emote**</a><br>
 > **emote add**<br>
 > Usage: `%emote add <emotename> <image_link>`<br>
 Aliases: create<br>
@@ -532,7 +531,7 @@ Aliases: create<br>
 Aliases: delete<br>
 > *Removes the given emote from your server.*
 
-**roleme**<br>
+<a name="roleme">**roleme**</a><br>
 > **roleme add**<br>
 > Usage: `%roleme add <rolename>`<br>
 > *This command adds a role that can be self-assigned using the roleme command.*
@@ -545,7 +544,7 @@ Aliases: delete<br>
 > Usage: `%roleme remove <rolename>`<br>
 > *This command removes a role that can be self-assigned from the roleme command.*
 
-**room**<br>
+<a name="room">**room**</a><br>
 > **room assign**<br>
 > Usage: `%room assign <user>`<br>
 > *This command converts a non-Spectra room to a room owned by the given user*
@@ -562,7 +561,7 @@ Aliases: delete<br>
 > Usage: `%room permanent <true|false>`<br>
 > *This room is used to convert a regular (non-Spectra room) to a permanent room, or convert a Spectra room to a regular room.*
 
-**tag**<br>
+<a name="tag">**tag**</a><br>
 > **tag import**<br>
 > Usage: `%tag import <tagname>`<br>
 > *This command imports a tag as a psuedo-command on the server. For example, if the tag `hug` was imported, you would be able to use `%hug` instead of `%tag hug`*
@@ -587,12 +586,16 @@ Aliases: delete<br>
 > Usage: `%tag unmirror <servername>`<br>
 > *This command un-mirrors a server, so its tags are no longer available on the current server.*
 
-**mute**<br>
+<a name="mute">**mute**</a><br>
 > **mute setup**<br>
 > Usage: `%mute setup [confirmation]`<br>
 > *This command sets up the "Muted" role on the server. The default configuration disallows sending messages in any channels, as well as being unable to connect to voice channels. It it recommened to create all channels on the server before running this setup.*
 
-**cmd**<br>
+<a name="authorize">**authorize**</a><br>
+Usage: `%authorize [authcode]`<br>
+**
+
+<a name="cmd">**cmd**</a><br>
 Usage: `%cmd <disable|enable|list>`<br>
 *This command (formerly known as "toggle"), is used to enable or disable commands on the server. When a command is disabled, it can still be used in any channel with "{commandname}" in the topic. For example, if speakerphone is disabled, it can still be used in a channel if the topic includes {speakerphone}.*
 
@@ -608,7 +611,7 @@ Usage: `%cmd <disable|enable|list>`<br>
 > Usage: `%cmd list`<br>
 > *This command lists the disabled commands on the server. If you see a command on the list that doesn't exist, you should still be able to "enable" it (to take it off the list). If you believe your disabled-commands list is corrupted, please contact jagrosh.*
 
-**feed**<br>
+<a name="feed">**feed**</a><br>
 Usage: `%feed <feedtype>`<br>
 Aliases: log<br>
 *This command sets up or removes feeds on the server.*
@@ -638,7 +641,7 @@ Aliases: clear delete<br>
 > Usage: `%feed taglog [channel]`<br>
 > *This command sets the `taglog` feed, which displays any tag changes by users on the current server. The full tag log can be found on jagrosh's bot server.*
 
-**ignore**<br>
+<a name="ignore">**ignore**</a><br>
 Usage: `%ignore <add|list|remove>`<br>
 *This command is used to make Spectra ignore a user, a role, or a channel. Spectra will not respond to commands or text by these users, users with these roles, or messages in these channels. However, Admins will not be ignored.*
 
@@ -678,7 +681,7 @@ Usage: `%ignore <add|list|remove>`<br>
 > > Usage: `%ignore remove user <username>`<br>
 > > *This command removes a user from the ignore list.*
 
-**leave**<br>
+<a name="leave">**leave**</a><br>
 Usage: `%leave <message>`<br>
 *This command sets the leave message for the server. This message supports JagTag and can include things like the user's name, server information, and more. See `%tag help` for more information about JagTag.*
 
@@ -691,7 +694,7 @@ Usage: `%leave <message>`<br>
 Aliases: remove delete<br>
 > *This command clears the server's leave message.*
 
-**mod**<br>
+<a name="mod">**mod**</a><br>
 Usage: `%mod <add|list|remove>`<br>
 *This command is for giving roles or users access to Spectra's moderator commands.*
 
@@ -723,7 +726,7 @@ Usage: `%mod <add|list|remove>`<br>
 > > Usage: `%mod remove user <username>`<br>
 > > *This command is used to remove a user from the moderator list.*
 
-**prefix**<br>
+<a name="prefix">**prefix**</a><br>
 Usage: `%prefix <add|list|remove>`<br>
 *This command is for adding, removing, and viewing the prefixes for the server. Multiple prefixes can be set. The prefix % is permanent and cannot be removed. The prefix / is enabled by default, but can be removed.*
 
@@ -739,7 +742,7 @@ Usage: `%prefix <add|list|remove>`<br>
 > Usage: `%prefix remove <prefix>`<br>
 > *This command removes a prefix from the list. The prefix % is permanent and cannot be removed.*
 
-**role**<br>
+<a name="role">**role**</a><br>
 Usage: `%role <subcommand>`<br>
 *This command is for basic role management on the server*
 
@@ -772,11 +775,11 @@ Aliases: perma<br>
 > Usage: `%role take <rolename> from <username>`<br>
 > *This command takes the specified role from the specified user.*
 
-**say**<br>
+<a name="say">**say**</a><br>
 Usage: `%say <text>`<br>
 *This command can be used by server admins to make Spectra say text. If the first word in the provided text is a channel mention, Spectra will say the text there instead.*
 
-**welcome**<br>
+<a name="welcome">**welcome**</a><br>
 Usage: `%welcome <message>`<br>
 *This command sets the welcome message for the server (that is sent when users join). This message supports JagTag and can include things like the user's name, server information, and more. See `%tag help` for more information about JagTag.*
 
@@ -789,7 +792,7 @@ Usage: `%welcome <message>`<br>
 Aliases: remove delete<br>
 > *This command clears the server's welcome message.*
 
-**welcomedm**<br>
+<a name="welcomedm">**welcomedm**</a><br>
 Usage: `%welcomedm <clear|set> <pagenum>`<br>
 *This command sets or clears a page of the Direct Message that is sent to users when they join the server.*
 
