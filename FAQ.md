@@ -23,9 +23,8 @@ Anyone with the **Manage Server** permission on your server has access to both A
 
 ### Why isn't the bot responding?
 There are a number of reasons why the bot might not respond to a command. Here are some of them:
-* The server is not authorized - Please see [[Getting Started]] for how to authorize your server. If `%help` works but no other commands do, this is probably the issue.
 * The bot is offline - If this is the case, it is _probably_ being updated. However, the bot is almost always online
-* The bot is loading or idling - If the bot was recently offline and just came online, it has to load data for all servers before it can take any commands. If the bot's status is the yellow "away" status, it is ignoring all commands (this is rare, and only used for maintenence)
+* The bot is loading or idling - If the bot was recently offline and just came online, it has to load data for all servers before it can take any commands. If the bot's status is the yellow "away" status or red "do not disturb", it is ignoring all commands (this is rare, and only used for maintenence)
 * The prefix was incorrect - If you think a command should have worked but it didn't, try again but with the prefix `%`. Each server can set up the prefix list however they want, but `%` is a permanent prefix that cannot be removed.
 * The command name was incorrect - Check your spelling! If you don't know the spelling, try `%help` to see the command in the list.
 * You don't have permission - If you don't have permission to run a command, the bot will ignore you if you try to use them.
