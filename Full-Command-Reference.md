@@ -311,6 +311,11 @@ Aliases: admins<br>
 Aliases: games<br>
 > *This command shows the most-played games on the server (currently), and can show who is playing a specific game.*
 
+> **server plot**<br>
+> Usage: `%server plot`<br>
+Aliases: plotjoins<br>
+> *This command shows a plot of the joins of the users currently on the server. This is not accurate for a full history (since it only looks at current members), but is useful for showing trends.*
+
 > **server settings**<br>
 > Usage: `%server settings`<br>
 > *This command shows the settings for the current server, including welcome/leave messages, prefixes, and tag commands.*
@@ -591,9 +596,9 @@ Aliases: delete<br>
 > Usage: `%mute setup [confirmation]`<br>
 > *This command sets up the "Muted" role on the server. The default configuration disallows sending messages in any channels, as well as being unable to connect to voice channels. It it recommened to create all channels on the server before running this setup.*
 
-<a name="authorize">**authorize**</a><br>
-Usage: `%authorize [authcode]`<br>
-**
+<a name="announce">**announce**</a><br>
+Usage: `%announce <channel> <rolename> | <announcement text>`<br>
+*This command makes an announcement that mentions all users with the provided role, even if the role is not normally mentionable. The message will be appended with the role mention, unless `{role}` is included, which will be replaced by the mention.*
 
 <a name="cmd">**cmd**</a><br>
 Usage: `%cmd <disable|enable|list>`<br>
