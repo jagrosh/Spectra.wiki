@@ -14,7 +14,7 @@ If you are a moderator or admin on a server, you have the ability to override ta
 ### Tag Mirrors
 By default, the only local tags available on a server are ones created _on that server_. However, admins can set up "tag mirrors". If Server A sets up a mirror to Server B, all of Server B's local tags will also be available on Server A. Note that mirrors are one-way; If you want to have the same set of tags on all of your servers, make sure that all servers mirror all other servers. (If you are not an admin, ask an admin to set up a mirror for you).
 ### Tag Commands
-Any tag can be "imported" so that it works as if it were a command. (So, instead of typing `%tag 8ball`, you can just type `%8ball`.) This is done with the `%tag import` and `%tag unimport` commands. Please see [[Creating a Custom Command]] and `%tag import help` for more info on this topic.
+Any tag can be "imported" so that it works as if it were a command. (So, instead of typing `%tag 8ball`, you can just type `%8ball`.) This is done with the `%tag import` and `%tag unimport` commands. Please see [[Creating a Custom Command (using Tags)]] and `%tag import help` for more info on this topic.
 
 # Technical Stuff
 * JagTag notation is available on the [[JagTag]] page; the underlying parser is in Java, so regular expressions and other syntax are Java-based
