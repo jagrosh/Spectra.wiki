@@ -8,7 +8,7 @@ Type `%help`. For more info about a command, and a list of its subcommands, type
 Try `%[insert command here] help` (ex: `%server help`). If you have a question about one of the subcommands, check the help for that subcommand too! (ex: `%tag create help` or `%contest list help`)
 
 ### Where is the help for commands like `choose` and `8ball`?
-Those actually aren't commands at all, they're imported tags (aka tag commands). Check out `%tag import help` or [[Creating a Custom Command]] for more info on imported tags.
+Those actually aren't commands at all, they're imported tags (aka tag commands). Check out `%tag import help` or [[Creating a Custom Command (using Tags)]] for more info on imported tags.
 
 ### How do I disable the bot or some commands in a channel?
 There are a few ways to do this. If you do `%ignore add channel <channel_name>` (ex: `%ignore add channel general`), the bot will ignore all commands (except moderators and admins) in that channel. This is recommended for any channels that you don't want the bot to be used in _at all_.<br>
