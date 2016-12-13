@@ -13,7 +13,7 @@ You can now begin to customize the bot for your server. Here are some things you
 * **Add Prefixes** - If there is a specific prefix you want Spectra to reply to (such as `!`), add it with `%prefix add !`. See `%prefix help` for other prefix commands
 * **Set a Welcome Message** - Use `%welcome Your Welcome Message Here` to set up a welcome message. Example: `%welcome Hello, <@{userid}>, welcome to {server}!`. See `%welcome help` for welcome commands, and [[JagTag]] for a list of available substitutions.
 * **Set up the Feeds** - To set up a feed, use `%feed <feedname> <channelname>` (example: `%feed serverlog #log_channel`). See `%feed help` for a list of feeds, and use `%feed <feedname> help` for information about a specific feed type. Also, for the `serverlog` feed, see [[Serverlog Feed Parameters]] for additional configuration.
-* **Create Custom Commands** - See [[Creating a Custom Command]] for how to make a "custom command" with Spectra
+* **Create Custom Commands** - See [[Creating a Custom Command (using Tags)]] for how to make a "custom command" with Spectra
 * **Set up tag mirrors** - Do you use Spectra on other servers, and want to use tags from there? See [[All About Tags!]] or `%tag mirror help` for setting up a mirror to that server so you can use those tags here!
 * **Add moderators** - Give your moderators access to the Moderator-level commands by adding their role -> `%mod add role <rolename>` (See `%mod help` for more info)
 
