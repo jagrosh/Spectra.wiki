@@ -1,5 +1,6 @@
 ### So you want Spectra for your server?
-Well, the first thing I'm going to ask you is: why? Are you already familiar/proficient in using it, and need most or all of it's features? Yes? Then by all means, continue! However, if you're just "adding it for the sake of adding it" or you just saw it somewhere but doesn't know what it does, it's probably _not the bot for you_. If you just want a bot that "does logs" or "does tags", I'd highly recommend finding a different bot [here](https://www.carbonitex.net/discord/bots) or [here](https://bots.discord.pw/). Otherwise, if you already know about Spectra, know how to use it, and want it, then keep reading!
+~~Well, the first thing I'm going to ask you is: why? Are you already familiar/proficient in using it, and need most or all of it's features? Yes? Then by all means, continue! However, if you're just "adding it for the sake of adding it" or you just saw it somewhere but doesn't know what it does, it's probably _not the bot for you_. If you just want a bot that "does logs" or "does tags", I'd highly recommend finding a different bot [here](https://www.carbonitex.net/discord/bots) or [here](https://bots.discord.pw/). Otherwise, if you already know about Spectra, know how to use it, and want it, then keep reading!~~
+**Spectra is marked as private until further notice. This means that it cannot be added.**
 
 ### 1. Add the bot to your server
 Please read everything on this page, and then you can add the bot to your server via the link at the bottom.
@@ -16,8 +17,3 @@ You can now begin to customize the bot for your server. Here are some things you
 * **Create Custom Commands** - See [[Creating a Custom Command (using Tags)]] for how to make a "custom command" with Spectra
 * **Set up tag mirrors** - Do you use Spectra on other servers, and want to use tags from there? See [[All About Tags!]] or `%tag mirror help` for setting up a mirror to that server so you can use those tags here!
 * **Add moderators** - Give your moderators access to the Moderator-level commands by adding their role -> `%mod add role <rolename>` (See `%mod help` for more info)
-
-### Link
-You can add the bot by clicking this link (if it's not already there):<br>
-🔗 https://discordapp.com/oauth2/authorize?client_id=169456930362884098&permissions=297921599&scope=bot<br>
-You can remove permissions if you wish, but some commands require some extra permissions; what is listed is the "recommended" set. Please do not invite the bot to small servers, test servers, or bot collection servers. **Your server should have (at minimum) 20-30 active members.** If your server is small but you are proficient with the bot already, please send a DM to jagrosh. In the DM, please include a description of your community, and any links to outside references (like if your community has a website or forum).
