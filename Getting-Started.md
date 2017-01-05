@@ -18,7 +18,7 @@ You can now begin to customize the bot for your server. Here are some things you
 * **Set up tag mirrors** - Do you use Spectra on other servers, and want to use tags from there? See [[All About Tags!]] or `%tag mirror help` for setting up a mirror to that server so you can use those tags here!
 * **Add moderators** - Give your moderators access to the Moderator-level commands by adding their role -> `%mod add role <rolename>` (See `%mod help` for more info)
 
-~~### Link
-You can add the bot by clicking this link (if it's not already there):<br>
+### ~~Link~~
+~~You can add the bot by clicking this link (if it's not already there):<br>
 🔗 https://discordapp.com/oauth2/authorize?client_id=169456930362884098&permissions=297921599&scope=bot<br>
 You can remove permissions if you wish, but some commands require some extra permissions; what is listed is the "recommended" set. Please do not invite the bot to small servers, test servers, or bot collection servers. **Your server should have (at minimum) 20-30 active members.** If your server is small but you are proficient with the bot already, please send a DM to jagrosh. In the DM, please include a description of your community, and any links to outside references (like if your community has a website or forum).~~
