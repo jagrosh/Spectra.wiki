@@ -1,5 +1,59 @@
 Several parts of Spectra utilize JagTag notation, such as tags, welcome messages, and leave messages. JagTag is a text-processing language that can be customized for different applications. For full documentation on the JagTag java library, check out the [repository](https://github.com/jagrosh/JagTag). Please check out the documentation on methods available in Spectra here, as well as the [examples](JagTag#examples) below!
 
+## Discord
+These methods deal with Discord entities, like users, channels, etc.
+
+**{user}** - Returns the name of the user than ran the tag<br>
+**{user:SEARCH}** - Returns the name of the user found based on the given search
+> Example: `I found {user:jagro}`<br>
+> Input: `%tag example`<br>
+> Output: `I found jagrosh`
+
+**{}** - 
+> Example: ``<br>
+> Input: `%tag example`<br>
+> Output: ``
+
+**{}** - 
+> Example: ``<br>
+> Input: `%tag example`<br>
+> Output: ``
+
+**{}** - 
+> Example: ``<br>
+> Input: `%tag example`<br>
+> Output: ``
+
+**{}** - 
+> Example: ``<br>
+> Input: `%tag example`<br>
+> Output: ``
+
+**{}** - 
+> Example: ``<br>
+> Input: `%tag example`<br>
+> Output: ``
+
+**{}** - 
+> Example: ``<br>
+> Input: `%tag example`<br>
+> Output: ``
+
+**{}** - 
+> Example: ``<br>
+> Input: `%tag example`<br>
+> Output: ``
+
+**{}** - 
+> Example: ``<br>
+> Input: `%tag example`<br>
+> Output: ``
+
+**{}** - 
+> Example: ``<br>
+> Input: `%tag example`<br>
+> Output: ``
+
 ## Arguments
 Arguments deal with input that is provided when the jagtag code is run. For example, when using a tag, users can provide input to the tag (after the name) and this input is provided as arguments.<br><br>
 
@@ -143,10 +197,35 @@ String methods are used for text manipulation
 > Input: `%tag example`<br>
 > Output: `Your hash is: -292243057`
 
-## Stuff
-Descrip
+## Time
+These methods are designed for dealing with time and time formatting
 
-**{}** - 
-> Example: ``<br>
+**{now}** - Shows the current time, formatted to RFC 1123<br>
+**{now:FORMAT}** Shows the current time, formatted as specified. See the [DateTimeFormatter Patterns documentation](https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html#patterns) for available format symbols
+> Example: `The current year is {now:YYYY}`<br>
 > Input: `%tag example`<br>
-> Output: ``
+> Output: `The current year is 2017`
+
+**{now}** - Shows the current time, formatted to RFC 1123<br>
+**{now:FORMAT}** Shows the current time, formatted as specified. See the [DateTimeFormatter Patterns documentation](https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html#patterns) for available format symbols
+> Example: `The current year is {now:YYYY}`<br>
+> Input: `%tag example`<br>
+> Output: `The current year is 2017`
+
+**{time:EPOCH MILLIS|FORMAT}** - Parses the provided epoch milliseconds to the specified formatted time. If the format is not provided, it uses RFC 1123
+> Example: `Current minutes: {time:1496519175495|mm}`<br>
+> Input: `%tag example`<br>
+> Output: `Current minutes: 46`
+
+## Variables
+These methods are for dealing with variables. Variable values are not persistent after tags are run; these are for in-line changes only.
+
+**{set:NAME|VALUE}** - Sets a variable to a value. This doesn't return any string
+> Example: `{set:count|80} I'm setting the count to 80`<br>
+> Input: `%tag example`<br>
+> Output: `I'm setting the count to 80`
+
+**{get:NAME}** - Recalls a variable. The variable must exist.
+> Example: `{set:food|Pizza} My favorite food is {get:food}`<br>
+> Input: `%tag example`<br>
+> Output: `My favorite food is Pizza`
