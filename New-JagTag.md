@@ -1,25 +1,32 @@
 Several parts of Spectra utilize JagTag notation, such as tags, welcome messages, and leave messages. JagTag is a text-processing language that can be customized for different applications. For full documentation on the JagTag java library, check out the [repository](https://github.com/jagrosh/JagTag). Please check out the documentation on methods available in Spectra here, as well as the [examples](JagTag#examples) below!
+# Methods
+* [Discord Methods](#discord)
+* [Arguments Methods](#arguments)
+* [Functional Methods](#functional)
+* [Strings Methods](#strings)
+* [Time Methods](#time)
+* [Variables Methods](#variables)
 
 ## Discord
 These methods deal with Discord entities, like users, channels, etc.
 
 **{user}** - Returns the name of the user that ran the tag<br>
 **{user:SEARCH}** - Returns the name of the user found based on the given search
-> Example: `I found {user:jagro}`<br>
+> Example: `I found {user:jagro} and me, {user}`<br>
 > Input: `%tag example`<br>
-> Output: `I found jagrosh`
+> Output: `I found jagrosh and me, Minn`
 
 **{nick}** - Returns the nickname of the user that ran the tag<br>
 **{nick:SEARCH}** - Returns the nickname of the user found based on the given search
-> Example: `{nick:jagro} is the nickname of jagrosh`<br>
+> Example: `{nick:jagro} is the nickname of jagrosh, and {nick} is my nickname`<br>
 > Input: `%tag example`<br>
-> Output: `Midna is the nickname of jagrosh`
+> Output: `Midna is the nickname of jagrosh, and TheWiki is my nickname`
 
 **{discrim}** - Returns the discriminator of the user that ran the tag<br>
 **{discrim:SEARCH}** - Returns the discriminator of the user found based on the given search
-> Example: `jagrosh's discrim is {discrim:jagro}`<br>
+> Example: `jagrosh's discrim is {discrim:jagro}, but mine is {discrim}`<br>
 > Input: `%tag example`<br>
-> Output: `jagrosh's discrim is 4824`
+> Output: `jagrosh's discrim is 4824, but mine is 1337`
 
 **{avatar}** - Returns the url of the avatar of the user that ran the tag<br>
 **{avatar:SEARCH}** - Returns the url of the avatar  of the user found based on the given search
@@ -262,3 +269,10 @@ These methods are for dealing with variables. Variable values are not persistent
 > Example: `{set:food|Pizza} My favorite food is {get:food}`<br>
 > Input: `%tag example`<br>
 > Output: `My favorite food is Pizza`
+<br>
+
+# Examples
+* **Mention a user**: `<@{userid}>`
+* **Give a response only if one is provided**: `{if:{argslen}|=|0|then:Please say something|else:{nick} said: {args}}`
+* **Give the number of users in a server _only_ if it is a multiple of 100**: `{if:{math:{servercount}}|%|100}|=|0|then:That's {servercount} users!|else:}`
+* **Pick a random phrase**: `I ate {choose:too many|a lot of|a big pile of|{range:0|100}|2 and a half} cookies!`
