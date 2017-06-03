@@ -3,56 +3,89 @@ Several parts of Spectra utilize JagTag notation, such as tags, welcome messages
 ## Discord
 These methods deal with Discord entities, like users, channels, etc.
 
-**{user}** - Returns the name of the user than ran the tag<br>
+**{user}** - Returns the name of the user that ran the tag<br>
 **{user:SEARCH}** - Returns the name of the user found based on the given search
 > Example: `I found {user:jagro}`<br>
 > Input: `%tag example`<br>
 > Output: `I found jagrosh`
 
-**{}** - 
-> Example: ``<br>
+**{nick}** - Returns the nickname of the user that ran the tag<br>
+**{nick:SEARCH}** - Returns the nickname of the user found based on the given search
+> Example: `{nick:jagro} is the nickname of jagrosh`<br>
 > Input: `%tag example`<br>
-> Output: ``
+> Output: `Midna is the nickname of jagrosh`
 
-**{}** - 
-> Example: ``<br>
+**{discrim}** - Returns the discriminator of the user that ran the tag<br>
+**{discrim:SEARCH}** - Returns the discriminator of the user found based on the given search
+> Example: `jagrosh's discrim is {discrim:jagro}`<br>
 > Input: `%tag example`<br>
-> Output: ``
+> Output: `jagrosh's discrim is 4824`
 
-**{}** - 
-> Example: ``<br>
+**{avatar}** - Returns the url of the avatar of the user that ran the tag<br>
+**{avatar:SEARCH}** - Returns the url of the avatar  of the user found based on the given search
+> Example: `My avatar: {avatar}`<br>
 > Input: `%tag example`<br>
-> Output: ``
+> Output: `My avatar: http://website.com/image.png`
 
-**{}** - 
-> Example: ``<br>
+**{creation:ENTITY ID}** - Returns the creation time of an entity based on its ID
+> Example: `The account was created {creation:113156185389092864}`<br>
 > Input: `%tag example`<br>
-> Output: ``
+> Output: `The account was created Mon, 9 Nov 2015 06:02:16 GMT`
 
-**{}** - 
-> Example: ``<br>
+**{userid}** - Returns the id of the user running the tag
+> Example: `My id is {userid}`<br>
 > Input: `%tag example`<br>
-> Output: ``
+> Output: `My id is 113156185389092864`
 
-**{}** - 
-> Example: ``<br>
+**{atuser}** - Returns a ping of the user running the tag. This is equivalent to `<@{userid}>`
+> Example: `Ping me {atuser}`<br>
 > Input: `%tag example`<br>
-> Output: ``
+> Output: `Ping me @jagrosh`
 
-**{}** - 
-> Example: ``<br>
+**{server}** - Returns the name of the server
+> Example: `Welcome to {server}!`<br>
 > Input: `%tag example`<br>
-> Output: ``
+> Output: `Welcome to jagrosh's Bots!`
 
-**{}** - 
-> Example: ``<br>
+**{serverid}** - Returns the ID of the server
+> Example: `This server's ID is {serverid}`<br>
 > Input: `%tag example`<br>
-> Output: ``
+> Output: `This server's ID is 147698382092238848`
 
-**{}** - 
-> Example: ``<br>
+**{servercount}** - Returns the number of members on the server
+> Example: `There's {servercount} members`<br>
 > Input: `%tag example`<br>
-> Output: ``
+> Output: `There's 1931 members`
+
+**{servericon}** - Returns the icon url of the server
+> Example: `Icon: {servericon}`<br>
+> Input: `%tag example`<br>
+> Output: `Icon: http://website.com/icon.png`
+
+**{channel}** - Returns the name of the current channel
+> Example: `This is #{channel}`<br>
+> Input: `%tag example`<br>
+> Output: `This is #testing_calm`
+
+**{channelid}** - Returns the id of the current channel
+> Example: `This channel ID is {channelid}`<br>
+> Input: `%tag example`<br>
+> Output: `This channel ID is 147698606739161088`
+
+**{randuser}** - Returns the name of a random user on the server
+> Example: `Send a message to {randuser} please`<br>
+> Input: `%tag example`<br>
+> Output: `Send a message to Pointy please`
+
+**{randonline}** - Returns the name of a random online user on the server
+> Example: `Hey look! {randonline} is online!`<br>
+> Input: `%tag example`<br>
+> Output: `Hey look! Fi is online!`
+
+**{randchannel}** - Returns the name of a random channel on the server
+> Example: `Lets see what's going on in #{randchannel}`<br>
+> Input: `%tag example`<br>
+> Output: `Let's see what's going on in #support`
 
 ## Arguments
 Arguments deal with input that is provided when the jagtag code is run. For example, when using a tag, users can provide input to the tag (after the name) and this input is provided as arguments.<br><br>
