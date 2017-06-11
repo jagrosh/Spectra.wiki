@@ -2,14 +2,15 @@
 In a _slight_ contrast to the [[Serverlog Feed Parameters]], the parameters for the modlog are very simple. Simply add the parameters listed below when setting up the modlog feed to disable individual items from the modlog (all are enabled by default)
 
 ### Actions
-|Action|Parameter|Explanation|
-|---|---|---|---|
-|Kicks|-kick|Disables logging kicks|
-|Mutes|-mute|Disables logging mutes and unmutes|
-|Cleans|-clean|Disables logging cleans|
-|Manual (Discord Client) Bans|-manualban|Disables logging bans/unbans message sent when un/banning someone _not_ via command (the message that does not include a moderator name)|
-|Command-driven Ban|-commandban|Disables logging bans/unbans when using Spectra's command|
-|Command-driven softban|-commandsoftban|Disables logging softbans|
+| Action | Parameter | Explanation |
+| ------ | --------- | ----------- |
+| Kicks | -kick | Disables logging kicks |
+| Mutes | -mute | Disables logging mutes and unmutes |
+| Cleans | -clean | Disables logging cleans |
+| Manual (Discord Client) Bans | -manualban | Disables logging bans/unbans message sent when un/banning someone _not_ via command (the message that does not include a moderator name) |
+| Manual (Discord Client) Kicks | -manualkick | Disabled logging kicks message sent when someone is kicked from the server | 
+| Command-driven Ban | -commandban | Disables logging bans/unbans when using Spectra's command |
+| Command-driven softban | -commandsoftban | Disables logging softbans |
 
 ### Examples
 * Only-bans log: `-mute -kick -clean`
