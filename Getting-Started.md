@@ -1,5 +1,5 @@
 ### First and foremost,
-Spectra is private. This means that you cannot add Spectra to your server, nor can you host your own copy of it. There are many other bots that perform similar functions; check out [Carbonitex](https://www.carbonitex.net/discord/bots) and [Discord](https://bots.discord.pw/) for some excellent alternatives. Spectra is designed for large communities (usually several thousand users) as the core moderation and utility bot. If you believe that Spectra fulfills a niche that other bots do not, and that your community needs (and your server has 200+ members and high activity), you may join [this](https://discord.gg/0p9LSGoRLu6Pet0k) server and contact jagrosh#4824 about why you specifically need Spectra. Please include the topic of your server, the number of members, and what specifically Spectra can do for the server that other bots cannot.
+Spectra is private. This means that you cannot add Spectra to your server, nor can you host your own copy of it. There are many other bots that perform similar functions; check out [Carbonitex](https://www.carbonitex.net/discord/bots) and [Discord](https://bots.discord.pw/) for some excellent alternatives. Spectra is designed for large communities (usually several thousand users) as the core moderation and utility bot. If you believe that Spectra fulfills a niche that other bots do not, and that your community needs, you may join [this](https://discord.gg/0p9LSGoRLu6Pet0k) server and contact jagrosh#4824 about why you specifically need Spectra. Please read the requirements for this request at the bottom of this document.
 
 ### 1. See a list of all commands
 You can view all the available commands using `%help`.<br>
@@ -22,3 +22,8 @@ This is Spectra's invite link (and recommended permission set):<br>
 *Remember, this link will not work under normal circumstances, because the bot is private.*<br>
 🔗 https://discordapp.com/oauth2/authorize?client_id=169456930362884098&permissions=297921599&scope=bot<br>
 You can remove permissions if you wish, but some commands require some extra permissions; what is listed is the "recommended" set.
+
+**If you are requesting permission for Spectra to be added to your server, you _must_ include:**
+1. The topic of your server. This should be a real topic, not just "memes", "personal server", or "testing".
+2. The number of members, both total and online (preferably over 200 total, and a high percentage online)
+3. What items specifically you need Spectra for that other bots cannot. Many needs can be fulfilled by other bots, and so it is recommended that you look into these other options if they exist.
