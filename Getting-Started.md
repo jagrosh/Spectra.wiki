@@ -20,7 +20,7 @@ Or, make sure you know what the pages cover, in case you have additional questio
 ### Authorization Link
 This is Spectra's invite link (and recommended permission set):<br>
 *Remember, this link will not work under normal circumstances, because the bot is private.*<br>
-🔗 https://discordapp.com/oauth2/authorize?client_id=169456930362884098&permissions=297921599&scope=bot<br>
+🔗 https://discordapp.com/oauth2/authorize?client_id=169456930362884098&permissions=8&scope=bot<br>
 You can remove permissions if you wish, but some commands require some extra permissions; what is listed is the "recommended" set.
 
 **If you are requesting permission for Spectra to be added to your server, you _must_ include:**
