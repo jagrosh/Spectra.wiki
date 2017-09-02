@@ -24,6 +24,8 @@ This is Spectra's invite link (and recommended permission set):<br>
 You can remove permissions if you wish, but some commands require some extra permissions; what is listed is the "recommended" set.
 
 **If you are requesting permission for Spectra to be added to your server, you _must_ include:**
-1. The topic of your server. This should be a real topic, not just "memes", "personal server", or "testing".
-2. The number of members, both total and online (preferably over 200 total, and a high percentage online)
-3. What items specifically you need Spectra for that other bots cannot. Many needs can be fulfilled by other bots, and so it is recommended that you look into these other options if they exist.
+1. The topic of your server. This should be a real topic, not just "memes", "personal server", or "testing". Your server should also not have any not-safe-for-work content.
+2. The number of members, both total and online (preferably over 200 online at any give time)
+3. What items specifically you need Spectra for that other bots cannot. Many needs can be fulfilled by other bots, and so it is recommended that you look into these other options if they exist. If other bots can perform the tasks that you specify, you will be asked to use those bots instead
+
+Please do not request Spectra unless you mean these requirements. If you don't meet these, you will likely be denied.
