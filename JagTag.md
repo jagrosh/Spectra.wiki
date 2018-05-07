@@ -246,12 +246,6 @@ These methods are designed for dealing with time and time formatting
 > Input: `%tag example`<br>
 > Output: `The current year is 2017`
 
-**{now}** - Shows the current time, formatted to RFC 1123<br>
-**{now:FORMAT}** Shows the current time, formatted as specified. See the [DateTimeFormatter Patterns documentation](https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html#patterns) for available format symbols
-> Example: `The current year is {now:YYYY}`<br>
-> Input: `%tag example`<br>
-> Output: `The current year is 2017`
-
 **{time:EPOCH MILLIS|FORMAT}** - Parses the provided epoch milliseconds to the specified formatted time. If the format is not provided, it uses RFC 1123
 > Example: `Current minutes: {time:1496519175495|mm}`<br>
 > Input: `%tag example`<br>
@@ -274,5 +268,5 @@ These methods are for dealing with variables. Variable values are not persistent
 # Examples
 * **Mention a user**: `<@{userid}>`
 * **Give a response only if one is provided**: `{if:{argslen}|=|0|then:Please say something|else:{nick} said: {args}}`
-* **Give the number of users in a server _only_ if it is a multiple of 100**: `{if:{math:{servercount}}|%|100}|=|0|then:That's {servercount} users!|else:}`
+* **Give the number of users in a server _only_ if it is a multiple of 100**: `{if:{math:{servercount}|%|100}|=|0|then:That's {servercount} users!|else:}`
 * **Pick a random phrase**: `I ate {choose:too many|a lot of|a big pile of|{range:0|100}|2 and a half} cookies!`
