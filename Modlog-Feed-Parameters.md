@@ -1,3 +1,9 @@
+# **⚠ Spectra's Logging and Moderation Features Are Discontinued**
+## Please find other bots, such as [Vortex](https://github.com/jagrosh/Vortex/wiki) for these features.
+## Read through previous #announcements in [the support server](https://invite.gg/jagrosh) for more information
+
+### The information on this page is no longer relevant
+```
 ### Introduction
 In a _slight_ contrast to the [[Serverlog Feed Parameters]], the parameters for the modlog are very simple. Simply add the parameters listed below when setting up the modlog feed to disable individual items from the modlog (all are enabled by default)
 
@@ -21,3 +27,4 @@ Q: How many options can I chain together?<br>
 A: As many as you like! Customize it to your liking<br><br>
 Q: Where do I put the options?<br>
 A: In the command that you use to set the log. Ex: `%feed modlog #channel_name -manualban -clean`
+```
