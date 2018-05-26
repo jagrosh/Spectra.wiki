@@ -1,3 +1,9 @@
+# **⚠ Spectra's Logging and Moderation Features Are Discontinued**
+## Please find other bots, such as [Vortex](https://github.com/jagrosh/Vortex/wiki) for these features.
+## Read through previous #announcements in [the support server](https://invite.gg/jagrosh) for more information
+
+### The information on this page is no longer relevant
+```
 ### Introduction
 The serverlog feed is very configurable, if you know how to set it up. Almost anything that gets sent can be disabled or limited. For most logged items, you can make the feed ignore any users, or all except some subset of users. Note: you must include the _full_ list of options every time you set up the feed again. You can see the currently-set options with `%feed list`
 
@@ -28,3 +34,4 @@ Q: How do I get the IDs?<br>
 A: You can enable Developer Mode in your client, or use `%info [username]` to get a user ID and `%channel [channelname]` to get a channel ID<br><br>
 Q: Where do I put the options?<br>
 A: In the command that you use to set the log. Ex: `%feed serverlog #channel_name -a113156185389092864 -voice`
+```
